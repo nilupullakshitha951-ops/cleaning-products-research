@@ -1,0 +1,397 @@
+
+<html>
+<head>
+<style>
+body {
+    font-family: Arial;
+    background: #f3f5f9;
+    color: #202b3c;
+    padding: 25px;
+}
+h1 { color: #183b63; }
+h2 { color: #24527a; }
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 12px;
+    display: inline-block;
+    min-width: 150px;
+    box-shadow: 0 2px 8px #0001;
+}
+.section {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+.data {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13px;
+}
+.data th, .data td {
+    border: 1px solid #ddd;
+    padding: 9px;
+    text-align: center;
+}
+.data th {
+    background: #24527a;
+    color: white;
+}
+.note {
+    background: #fff4d6;
+    padding: 14px;
+    border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<h1>CHEMICAL FINGERPRINTING OF COMMERCIAL CLEANING PRODUCTS</h1>
+<p>Machine Learning-Based Classification and Anomaly Screening</p>
+
+<div class="card">
+<h2>32</h2><p>Total Samples</p>
+</div>
+
+<div class="card">
+<h2>4</h2><p>Product Categories</p>
+</div>
+
+<div class="card">
+<h2>3</h2><p>Physicochemical Features</p>
+</div>
+
+<div class="section">
+<h2>Model Performance</h2>
+<div>                        <script type="text/javascript">window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>                <div id="bbe1ba04-934f-44fa-a292-736aac649131" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("bbe1ba04-934f-44fa-a292-736aac649131")) {                    Plotly.newPlot(                        "bbe1ba04-934f-44fa-a292-736aac649131",                        [{"alignmentgroup":"True","hovertemplate":"Model=%{x}\u003cbr\u003eAccuracy=%{text}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Logistic Regression","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"Logistic Regression","offsetgroup":"Logistic Regression","orientation":"v","showlegend":true,"text":[0.875],"textposition":"outside","x":["Logistic Regression"],"xaxis":"x","y":[0.875],"yaxis":"y","type":"bar","texttemplate":"%{text:.2%}"},{"alignmentgroup":"True","hovertemplate":"Model=%{x}\u003cbr\u003eAccuracy=%{text}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"KNN","marker":{"color":"#EF553B","pattern":{"shape":""}},"name":"KNN","offsetgroup":"KNN","orientation":"v","showlegend":true,"text":[0.9688],"textposition":"outside","x":["KNN"],"xaxis":"x","y":[0.9688],"yaxis":"y","type":"bar","texttemplate":"%{text:.2%}"},{"alignmentgroup":"True","hovertemplate":"Model=%{x}\u003cbr\u003eAccuracy=%{text}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"SVM","marker":{"color":"#00cc96","pattern":{"shape":""}},"name":"SVM","offsetgroup":"SVM","orientation":"v","showlegend":true,"text":[0.9688],"textposition":"outside","x":["SVM"],"xaxis":"x","y":[0.9688],"yaxis":"y","type":"bar","texttemplate":"%{text:.2%}"},{"alignmentgroup":"True","hovertemplate":"Model=%{x}\u003cbr\u003eAccuracy=%{text}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Random Forest","marker":{"color":"#ab63fa","pattern":{"shape":""}},"name":"Random Forest","offsetgroup":"Random Forest","orientation":"v","showlegend":true,"text":[0.875],"textposition":"outside","x":["Random Forest"],"xaxis":"x","y":[0.875],"yaxis":"y","type":"bar","texttemplate":"%{text:.2%}"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"Model"},"categoryorder":"array","categoryarray":["Logistic Regression","KNN","SVM","Random Forest"]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"Accuracy"},"range":[0,1.1]},"legend":{"title":{"text":"Model"},"tracegroupgap":0},"title":{"text":"Machine Learning Model Performance"},"barmode":"relative"},                        {"responsive": true}                    )                };                            </script>        </div>
+<table border="1" class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Model</th>
+      <th>Accuracy</th>
+      <th>Accuracy_SD</th>
+      <th>Precision_Macro</th>
+      <th>Recall_Macro</th>
+      <th>F1_Macro</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Logistic Regression</td>
+      <td>0.8750</td>
+      <td>0.1531</td>
+      <td>0.8646</td>
+      <td>0.8750</td>
+      <td>0.8604</td>
+    </tr>
+    <tr>
+      <td>KNN</td>
+      <td>0.9688</td>
+      <td>0.0541</td>
+      <td>0.9792</td>
+      <td>0.9688</td>
+      <td>0.9667</td>
+    </tr>
+    <tr>
+      <td>SVM</td>
+      <td>0.9688</td>
+      <td>0.0541</td>
+      <td>0.9792</td>
+      <td>0.9688</td>
+      <td>0.9667</td>
+    </tr>
+    <tr>
+      <td>Random Forest</td>
+      <td>0.8750</td>
+      <td>0.0884</td>
+      <td>0.8958</td>
+      <td>0.8750</td>
+      <td>0.8708</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="section">
+<h2>Physicochemical Analysis</h2>
+<div>                            <div id="f461f793-6d62-46e4-8854-4d4193b9a80f" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script type="text/javascript">                                    window.PLOTLYENV=window.PLOTLYENV || {};                                    if (document.getElementById("f461f793-6d62-46e4-8854-4d4193b9a80f")) {                    Plotly.newPlot(                        "f461f793-6d62-46e4-8854-4d4193b9a80f",                        [{"alignmentgroup":"True","hovertemplate":"variable=Mean_pH\u003cbr\u003eCategory=%{x}\u003cbr\u003evalue=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Mean_pH","marker":{"color":"#636efa","pattern":{"shape":""}},"name":"Mean_pH","offsetgroup":"Mean_pH","orientation":"v","showlegend":true,"textposition":"auto","x":["Dishwashing Liquid","Floor Cleaner","Glass Cleaner","Laundry Detergent"],"xaxis":"x","y":[6.9875,8.5875,8.425,10.3625],"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"variable=Mean_EC\u003cbr\u003eCategory=%{x}\u003cbr\u003evalue=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Mean_EC","marker":{"color":"#EF553B","pattern":{"shape":""}},"name":"Mean_EC","offsetgroup":"Mean_EC","orientation":"v","showlegend":true,"textposition":"auto","x":["Dishwashing Liquid","Floor Cleaner","Glass Cleaner","Laundry Detergent"],"xaxis":"x","y":[1288.75,1250.0,608.75,1987.5],"yaxis":"y","type":"bar"},{"alignmentgroup":"True","hovertemplate":"variable=Mean_Density\u003cbr\u003eCategory=%{x}\u003cbr\u003evalue=%{y}\u003cextra\u003e\u003c\u002fextra\u003e","legendgroup":"Mean_Density","marker":{"color":"#00cc96","pattern":{"shape":""}},"name":"Mean_Density","offsetgroup":"Mean_Density","orientation":"v","showlegend":true,"textposition":"auto","x":["Dishwashing Liquid","Floor Cleaner","Glass Cleaner","Laundry Detergent"],"xaxis":"x","y":[1.0325,1.0125,0.9874999999999999,0.54125],"yaxis":"y","type":"bar"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmapgl":[{"type":"heatmapgl","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"xaxis":{"anchor":"y","domain":[0.0,1.0],"title":{"text":"Category"}},"yaxis":{"anchor":"x","domain":[0.0,1.0],"title":{"text":"value"}},"legend":{"title":{"text":"variable"},"tracegroupgap":0},"title":{"text":"Category-wise Physicochemical Characteristics"},"barmode":"group"},                        {"responsive": true}                    )                };                            </script>        </div>
+</div>
+
+<div class="section">
+<h2>Classification Errors</h2>
+<table border="1" class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sample_ID</th>
+      <th>Category</th>
+      <th>KNN_Prediction</th>
+      <th>SVM_Prediction</th>
+      <th>KNN_Correct</th>
+      <th>SVM_Correct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FC_01</td>
+      <td>Floor Cleaner</td>
+      <td>Dishwashing Liquid</td>
+      <td>Glass Cleaner</td>
+      <td>False</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="section">
+<h2>Combined Research Dataset</h2>
+<table border="1" class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Sample_ID</th>
+      <th>Mean_pH</th>
+      <th>Mean_EC</th>
+      <th>Mean_Density</th>
+      <th>Category</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DW_01</td>
+      <td>6.8</td>
+      <td>1250</td>
+      <td>1.02</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_02</td>
+      <td>7.0</td>
+      <td>1280</td>
+      <td>1.03</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_03</td>
+      <td>7.2</td>
+      <td>1320</td>
+      <td>1.04</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_04</td>
+      <td>6.5</td>
+      <td>1180</td>
+      <td>1.01</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_05</td>
+      <td>7.5</td>
+      <td>1400</td>
+      <td>1.06</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_06</td>
+      <td>6.9</td>
+      <td>1300</td>
+      <td>1.03</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_07</td>
+      <td>7.3</td>
+      <td>1360</td>
+      <td>1.05</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>DW_08</td>
+      <td>6.7</td>
+      <td>1220</td>
+      <td>1.02</td>
+      <td>Dishwashing Liquid</td>
+    </tr>
+    <tr>
+      <td>LD_01</td>
+      <td>10.2</td>
+      <td>1850</td>
+      <td>0.52</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_02</td>
+      <td>10.8</td>
+      <td>2200</td>
+      <td>0.58</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_03</td>
+      <td>9.8</td>
+      <td>1650</td>
+      <td>0.48</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_04</td>
+      <td>11.1</td>
+      <td>2450</td>
+      <td>0.62</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_05</td>
+      <td>10.5</td>
+      <td>2050</td>
+      <td>0.55</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_06</td>
+      <td>9.5</td>
+      <td>1500</td>
+      <td>0.45</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_07</td>
+      <td>10.9</td>
+      <td>2300</td>
+      <td>0.60</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>LD_08</td>
+      <td>10.1</td>
+      <td>1900</td>
+      <td>0.53</td>
+      <td>Laundry Detergent</td>
+    </tr>
+    <tr>
+      <td>FC_01</td>
+      <td>7.2</td>
+      <td>850</td>
+      <td>0.98</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_02</td>
+      <td>8.5</td>
+      <td>1100</td>
+      <td>1.01</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_03</td>
+      <td>9.1</td>
+      <td>1450</td>
+      <td>1.03</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_04</td>
+      <td>7.8</td>
+      <td>950</td>
+      <td>0.99</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_05</td>
+      <td>10.2</td>
+      <td>1800</td>
+      <td>1.06</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_06</td>
+      <td>8.9</td>
+      <td>1350</td>
+      <td>1.02</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_07</td>
+      <td>9.5</td>
+      <td>1600</td>
+      <td>1.04</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>FC_08</td>
+      <td>7.5</td>
+      <td>900</td>
+      <td>0.97</td>
+      <td>Floor Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_01</td>
+      <td>7.1</td>
+      <td>420</td>
+      <td>0.96</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_02</td>
+      <td>8.2</td>
+      <td>520</td>
+      <td>0.98</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_03</td>
+      <td>9.0</td>
+      <td>680</td>
+      <td>1.00</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_04</td>
+      <td>7.6</td>
+      <td>460</td>
+      <td>0.97</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_05</td>
+      <td>10.1</td>
+      <td>950</td>
+      <td>1.03</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_06</td>
+      <td>8.7</td>
+      <td>620</td>
+      <td>0.99</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_07</td>
+      <td>9.4</td>
+      <td>780</td>
+      <td>1.02</td>
+      <td>Glass Cleaner</td>
+    </tr>
+    <tr>
+      <td>GC_08</td>
+      <td>7.3</td>
+      <td>440</td>
+      <td>0.95</td>
+      <td>Glass Cleaner</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="note">
+<b>Research Data Note:</b>
+The current classification findings are based on simulated data
+and require validation using actual laboratory measurements.
+</div>
+
+</body>
+</html>
